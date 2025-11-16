@@ -1,0 +1,28 @@
+Github
+    What is Github?
+    Version control System
+    dvcs cvs
+    Code upload + hosting => link
+    
+    Github Commands
+    1   git init :  folder .git
+        (folder select kren usme cmd type kren
+        phir cmd me type kren gitinit us k bad
+        ek massage aye ga Initialized empty Git repository
+        or ap ka folder me ek file ajaye gi .git k name se)   
+    
+    2   gitstatus
+        (Track kren ga hamary pas kitni files hai 
+         or konsi konsi files ko git track kar raha 
+         hai) 
+
+    3  git add .
+        (jitni files hai sb ka access de do)
+    
+        git add index.html about.html
+        (ek yeh is zaida files upload karne k liye)
+    
+        git add images/ home/ about/about.html
+        (ek yeh is zaida folder upload karne k liye)
+
+    
