@@ -24,5 +24,19 @@ Github
     
         git add images/ home/ about/about.html
         (ek yeh is zaida folder upload karne k liye)
+    
+    4   git status
+
+    5   git commit -m "message" (commit generate karta history jo ap k message se access ki jati hai)
+        (git commit -, "footer update & home page update)
+        (is se hum message send karen gay)
+
+    6   git config --global user.email "email"
+    
+    7   git confit --global user.name "username"
+
+    
+
+    
 
     
